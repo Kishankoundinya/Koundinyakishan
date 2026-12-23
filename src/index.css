@@ -2,7 +2,11 @@
 @import "tailwindcss";
 
 @theme {
+<<<<<<< HEAD
   --color-page: var(--bg-base);
+=======
+  --color-base: var(--bg-base);
+>>>>>>> origin/main
   --color-panel: var(--bg-panel);
   --color-panel2: var(--bg-panel2);
   --color-card: var(--bg-card);
@@ -27,6 +31,7 @@
 
 :root {
   color-scheme: dark;
+<<<<<<< HEAD
   --bg-base: #000000;
   --bg-panel: #040b10;
   --bg-panel2: #0a1b26;
@@ -41,10 +46,27 @@
   --accent: #3bb6d0;
   --accent2: #7be0f4;
   --nav-bg: rgba(0, 0, 0, 0.78);
+=======
+  --bg-base: #050414;
+  --bg-panel: #0a0824;
+  --bg-panel2: #242036;
+  --bg-card: #1a1728;
+  --bg-soft: #2a2640;
+  --bg-input: #131025;
+  --bg-tag: #251f38;
+  --tx-primary: #ffffff;
+  --tx-secondary: #9ca3af;
+  --tx-muted: #6b7280;
+  --line-color: #4b5563;
+  --accent: #8245ec;
+  --accent2: #c245ec;
+  --nav-bg: #363636;
+>>>>>>> origin/main
 }
 
 .light {
   color-scheme: light;
+<<<<<<< HEAD
   --bg-base: #f2f7fa;
   --bg-panel: #ffffff;
   --bg-panel2: #e3f0f6;
@@ -58,6 +80,21 @@
   --line-color: #c2dae6;
   --accent: #167a9a;
   --accent2: #25a5cf;
+=======
+  --bg-base: #f4f4f9;
+  --bg-panel: #ffffff;
+  --bg-panel2: #ece8f8;
+  --bg-card: #ffffff;
+  --bg-soft: #ede9fb;
+  --bg-input: #ffffff;
+  --bg-tag: #ede9fb;
+  --tx-primary: #161018;
+  --tx-secondary: #4b5563;
+  --tx-muted: #6b7280;
+  --line-color: #d8d4e5;
+  --accent: #8245ec;
+  --accent2: #a855f7;
+>>>>>>> origin/main
   --nav-bg: rgba(255, 255, 255, 0.92);
 }
 
@@ -67,6 +104,7 @@
 html{
   scroll-behavior: smooth;
 }
+<<<<<<< HEAD
 html, body{
   background-color: var(--bg-base);
 }
@@ -105,3 +143,5 @@ html, body{
 .light .section-band{
   background: linear-gradient(to right, var(--bg-panel), var(--bg-panel2));
 }
+=======
+>>>>>>> origin/main

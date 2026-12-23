@@ -66,6 +66,7 @@ const Contact = () => {
     return (
         <section
             id='Contact'
+<<<<<<< HEAD
             className='flex-1 min-h-screen flex flex-col items-center justify-center pt-28 pb-28 md:pb-16 px-5 sm:px-8'
         >
             <ToastContainer />
@@ -74,6 +75,17 @@ const Contact = () => {
                 <div className="w-22 sm:w-32 h-1 bg-accent mx-auto mt-3"></div>
             </Reveal>
             <Reveal delay={150} className='w-full max-w-md glass-card p-6 rounded-xl shadow-2xl border'>
+=======
+            className='flex flex-col items-center justify-center py-24 px-[6vw] md:px-[7vw] lg:px-[20vw]'
+        >
+            <ToastContainer />
+            <Reveal className="text-center mb-16">
+                <h2 className="text-3xl sm:text-4xl font-bold text-primary">CONTACT</h2>
+                <div className="w-22 sm:w-32 h-1 bg-accent mx-auto mt-4"></div>
+                <p className="text-secondary mt-4 text-lg font-semibold"></p>
+            </Reveal>
+            <Reveal delay={150} className='mt-8 w-full max-w-md bg-card p-6 rounded-lg shadow-lg border border-line'>
+>>>>>>> origin/main
                 <h3 className='text-xl font-semibold text-primary text-center'>Connect with me</h3>
                 <form ref={form} onSubmit={sendEmail} className="mt-4 flex flex-col space-y-4">
                     <input
@@ -81,28 +93,44 @@ const Contact = () => {
                         name="user_email"
                         placeholder="Your Email"
                         required
+<<<<<<< HEAD
                         className="w-full p-3 rounded-md bg-input/60 backdrop-blur-sm text-primary border border-line/80 focus:outline-none focus:border-accent"
+=======
+                        className="w-full p-3 rounded-md bg-input text-primary border border-line focus:outline-none focus:border-accent"
+>>>>>>> origin/main
                     />
                     <input
                         type="text"
                         name="user_name"
                         placeholder="Your Name"
                         required
+<<<<<<< HEAD
                         className="w-full p-3 rounded-md bg-input/60 backdrop-blur-sm text-primary border border-line/80 focus:outline-none focus:border-accent"
+=======
+                        className="w-full p-3 rounded-md bg-input text-primary border border-line focus:outline-none focus:border-accent"
+>>>>>>> origin/main
                     />
                     <input
                         type="text"
                         name="subject"
                         placeholder="Subject"
                         required
+<<<<<<< HEAD
                         className="w-full p-3 rounded-md bg-input/60 backdrop-blur-sm text-primary border border-line/80 focus:outline-none focus:border-accent"
+=======
+                        className="w-full p-3 rounded-md bg-input text-primary border border-line focus:outline-none focus:border-accent"
+>>>>>>> origin/main
                     />
                     <textarea
                         name="message"
                         placeholder="Message"
                         rows="4"
                         required
+<<<<<<< HEAD
                         className="w-full p-3 rounded-md bg-input/60 backdrop-blur-sm text-primary border border-line/80 focus:outline-none focus:border-accent"
+=======
+                        className="w-full p-3 rounded-md bg-input text-primary border border-line focus:outline-none focus:border-accent"
+>>>>>>> origin/main
                     />
 
                     <button

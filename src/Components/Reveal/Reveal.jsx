@@ -15,7 +15,11 @@ const Reveal = ({ children, delay = 0, direction = 'up', className = '' }) => {
                     observer.unobserve(entry.target);
                 }
             },
+<<<<<<< HEAD
             { threshold: 0.05, rootMargin: '0px' }
+=======
+            { threshold: 0.1, rootMargin: '0px 0px -10% 0px' }
+>>>>>>> origin/main
         );
 
         observer.observe(el);
