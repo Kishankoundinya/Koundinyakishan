@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-page: var(--bg-base);
+  --color-panel: var(--bg-panel);
+  --color-panel2: var(--bg-panel2);
+  --color-card: var(--bg-card);
+  --color-soft: var(--bg-soft);
+  --color-input: var(--bg-input);
+  --color-tag: var(--bg-tag);
+  --color-primary: var(--tx-primary);
+  --color-secondary: var(--tx-secondary);
+  --color-muted: var(--tx-muted);
+  --color-line: var(--line-color);
+  --color-accent: var(--accent);
+  --color-accent2: var(--accent2);
+  --color-nav: var(--nav-bg);
+  --animate-spin-slow: spin-slow 30s linear infinite;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+:root {
+  color-scheme: dark;
+  --bg-base: #000000;
+  --bg-panel: #040b10;
+  --bg-panel2: #0a1b26;
+  --bg-card: #08121a;
+  --bg-soft: #102432;
+  --bg-input: #060f16;
+  --bg-tag: #0c2230;
+  --tx-primary: #ffffff;
+  --tx-secondary: #9cb4c2;
+  --tx-muted: #6c8796;
+  --line-color: #1f4155;
+  --accent: #3bb6d0;
+  --accent2: #7be0f4;
+  --nav-bg: rgba(0, 0, 0, 0.78);
+}
+
+.light {
+  color-scheme: light;
+  --bg-base: #f2f7fa;
+  --bg-panel: #ffffff;
+  --bg-panel2: #e3f0f6;
+  --bg-card: #ffffff;
+  --bg-soft: #e3f2f8;
+  --bg-input: #ffffff;
+  --bg-tag: #dff1f9;
+  --tx-primary: #0f1b24;
+  --tx-secondary: #3f5866;
+  --tx-muted: #647c8a;
+  --line-color: #c2dae6;
+  --accent: #167a9a;
+  --accent2: #25a5cf;
+  --nav-bg: rgba(255, 255, 255, 0.92);
+}
+
+*{
+   font-family: "EB Garamond", serif;
+}
+html{
+  scroll-behavior: smooth;
+}
+html, body{
+  background-color: var(--bg-base);
+}
+.light .eye-background{
+  display: none;
+}
+
+/* Section background etched dragon alignment (center mobile, right desktop) */
+.section-bg-dragon{
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+@media (min-width: 1024px){
+  .section-bg-dragon{
+    -webkit-mask-position: right center;
+    mask-position: right center;
+  }
+}
+
+/* Frosted glassy card surface so the cyan-blue dragon subtly shines through */
+.glass-card{
+  background-color: rgba(8, 18, 26, 0.48);
+  backdrop-filter: blur(12px) saturate(130%);
+  -webkit-backdrop-filter: blur(12px) saturate(130%);
+  border-color: rgba(91, 192, 215, 0.28);
+}
+.hero-glow{
+  display: none;
+}
+.light .hero-glow{
+  display: block;
+}
+.section-band{
+  background: transparent;
+}
+.light .section-band{
+  background: linear-gradient(to right, var(--bg-panel), var(--bg-panel2));
+}
