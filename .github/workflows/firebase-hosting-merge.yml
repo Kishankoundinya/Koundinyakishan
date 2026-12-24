@@ -15,6 +15,19 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Debug source files
+        run: |
+          echo "Commit:"
+          git rev-parse HEAD
+
+          echo "Conflict markers in CSS:"
+          grep -nE '^(<<<<<<<|=======|>>>>>>>)' src/index.css || true
+
+          echo "Last 20 lines of CSS:"
+          tail -20 src/index.css
+
+          echo "Vite versions:"
+          npm ls vite @tailwindcss/vite
       - run: npm run build
       - uses: w9jds/firebase-action@v13.13.1
         with:
