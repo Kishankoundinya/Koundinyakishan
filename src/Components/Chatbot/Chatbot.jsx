@@ -29,11 +29,7 @@ const getResponse = (message) => {
         return "I can answer questions about Kishan's skills, projects, education, and how to reach him. Try asking things like \"What are your skills?\" or \"Tell me about your projects\".";
     }
 
-<<<<<<< HEAD
     if (/(skill|technology|tech stack|stack|language|tools|frontend|backend|database|programming|\bai\b|\bml\b|machine learning|langchain|langgraph|rag|chromadb|transformers|gemini|opencv)/.test(text)) {
-=======
-    if (/(skill|technology|tech stack|stack|language|tools|frontend|backend|database|programming)/.test(text)) {
->>>>>>> origin/main
         const grouped = SkillsInfo.map((cat) => `${cat.title}: ${cat.skills.map((s) => s.name).join(", ")}`).join("\n");
         return `Here are Kishan's skills:\n${grouped}`;
     }
@@ -120,15 +116,9 @@ const Chatbot = () => {
 
     return (
         <>
-<<<<<<< HEAD
             {/* Chat Window (below button on mobile, above button on desktop) */}
             {isOpen && (
                 <div className="fixed top-16 right-3.5 md:top-auto md:bottom-24 md:right-6 z-[70] w-[calc(100vw-1.75rem)] max-w-sm bg-card border border-line rounded-2xl shadow-2xl overflow-hidden flex flex-col h-[68vh] md:h-[70vh] max-h-[560px]">
-=======
-            {/* Chat Window */}
-            {isOpen && (
-                <div className="fixed bottom-24 right-4 sm:right-6 z-[70] w-[calc(100vw-2rem)] max-w-sm bg-card border border-line rounded-2xl shadow-2xl overflow-hidden flex flex-col h-[70vh] max-h-[560px]">
->>>>>>> origin/main
                     {/* Header */}
                     <div className="flex items-center gap-3 px-4 py-3 bg-gradient-to-r from-accent to-accent2 text-white">
                         <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-xl font-bold">
@@ -151,11 +141,7 @@ const Chatbot = () => {
                     </div>
 
                     {/* Messages */}
-<<<<<<< HEAD
                     <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-page/40">
-=======
-                    <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-base/40">
->>>>>>> origin/main
                         {messages.map((msg) => (
                             <div
                                 key={msg.id}
@@ -213,7 +199,6 @@ const Chatbot = () => {
                 </div>
             )}
 
-<<<<<<< HEAD
             {/* Floating Button (top-right on mobile, bottom-right on desktop) */}
             <button
                 onClick={() => setIsOpen((prev) => !prev)}
@@ -221,15 +206,6 @@ const Chatbot = () => {
                 className="fixed top-3.5 right-3.5 md:top-auto md:bottom-6 md:right-6 z-[70] w-10 h-10 md:w-14 md:h-14 rounded-full bg-gradient-to-r from-accent to-accent2 text-white flex items-center justify-center shadow-[0_0_18px_rgba(29,158,196,0.55)] hover:scale-110 transition-transform duration-300 cursor-pointer"
             >
                 {isOpen ? <FiX size={22} /> : <FiMessageSquare size={22} />}
-=======
-            {/* Floating Button */}
-            <button
-                onClick={() => setIsOpen((prev) => !prev)}
-                aria-label="Toggle chat"
-                className="fixed bottom-6 right-6 z-[70] w-14 h-14 rounded-full bg-gradient-to-r from-accent to-accent2 text-white flex items-center justify-center shadow-[0_0_20px_rgba(130,69,236,0.6)] hover:scale-110 transition-transform duration-300 cursor-pointer"
-            >
-                {isOpen ? <FiX size={26} /> : <FiMessageSquare size={26} />}
->>>>>>> origin/main
             </button>
         </>
     )
